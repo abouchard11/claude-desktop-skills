@@ -1,8 +1,10 @@
-# Claude Desktop Skills
+<h1 align="center">Claude Desktop Skills</h1>
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23503116.svg)](https://doi.org/10.5281/zenodo.23503116)
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.23503116"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.23503116.svg" alt="DOI"></a>
+</p>
 
-A collection of 10 high-leverage skills for Claude Desktop — reusable, structured prompts that turn Claude into a focused tool for common knowledge-work tasks.
+<p align="center"><b>10 high-leverage skills for Claude Desktop.</b></p>
 
 Each skill is a single markdown file you can drop into Claude Desktop's skills directory (or paste into a conversation) to get consistent, repeatable results.
 
@@ -42,3 +44,7 @@ Sibling skill suites. These are knowledge-work prompts, not product graphs.
 
 - [midnight-seo-skills](https://github.com/abouchard11/midnight-seo-skills) — portfolio SEO ops
 - [ai-citation-patterns](https://github.com/abouchard11/ai-citation-patterns) — GEO companion to the SEO suite
+
+---
+
+Built by [Alex Bouchard](https://github.com/abouchard11) at [MidnightDev](https://midnightdev.dev) · [Work with me](https://midnightdev.dev/services)
